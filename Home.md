@@ -1,1 +1,1 @@
-Welcome to the irisPause wiki!
+The wiki contains information for contributors to IrisPause
