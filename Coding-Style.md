@@ -1,3 +1,5 @@
+__Status:__ Work in progress
+
 Here we define the coding style for the IrisPause project. 
 
 ## Class, function and variables naming
